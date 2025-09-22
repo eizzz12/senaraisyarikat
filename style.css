@@ -1,0 +1,259 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+  color: #000;
+}
+
+/* === Navigation Menu === */
+nav {
+  background-color: #FFD700;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav .logo {
+  font-size: 22px;
+  font-weight: 600;
+  color: #000;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #e6c200;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+}
+
+/* === Halaman Utama (index.php) === */
+.hero-wrapper {
+  background: linear-gradient(to right, #FFD700, #ffffff);
+  padding: 10px 20px;
+}
+
+.hero-content {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  color: #222;
+  margin-bottom: 40px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.feature-card {
+  background-color: white;
+  border: 2px solid #FFD700;
+  border-radius: 10px;
+  padding: 25px 20px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-card .icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.feature-card p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* === Jadual & Senarai (syarikat_senarai.php) === */
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #FFD700;
+}
+
+h2 {
+  text-align: center;
+  color: #000;
+  margin-bottom: 25px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+table th {
+  background-color: #FFD700;
+  color: #000;
+}
+
+table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+table tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* === Borang Input (syarikat.php dan lain) === */
+form {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  border: 1px solid #FFD700;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #000;
+}
+
+input[type="text"], select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+input[type="submit"], .button {
+  background-color: #FFD700;
+  color: #000;
+  padding: 10px 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover, .button:hover {
+  background-color: #e6c200;
+}
+
+/* === Footer (jika ada) === */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #FFD700;
+  color: #000;
+  margin-top: 40px;
+}
+
+/* Kolum Tindakan lebih stabil */
+#jadualSyarikat th:nth-child(6),
+#jadualSyarikat td.tindakan {
+  width: 240px;         /* boleh laras 200–280px ikut lebar laman */
+  min-width: 220px;
+}
+
+/* Susun butang supaya tak bertindih */
+.actions {
+  display: flex;
+  gap: 6px;             /* jarak antara butang */
+  flex-wrap: wrap;      /* bila sempit, butang turun ke baris baru */
+  align-items: center;
+}
+
+/* Gaya butang kecil & kemas */
+.btn {
+  display: inline-block;
+  padding: 6px 10px;
+  font-size: 12px;
+  line-height: 1.2;
+  border-radius: 6px;
+  text-decoration: none;
+  border: 1px solid transparent;
+  white-space: nowrap;  /* teks butang kekal sebaris */
+}
+
+/* Warna ikut tindakan (ikut tema kuning/hitam/putih) */
+.btn-lihat { background: #f5f5f5; color:#111; border-color:#e5e5e5; }
+.btn-edit  { background: #ffd84d; color:#111; border-color:#e6b800; }
+.btn-padam { background: #ffe0e0; color:#a10000; border-color:#ffb3b3; }
+
+/* Responsif: pada skrin sempit, susun menegak */
+@media (max-width: 640px) {
+  #jadualSyarikat th:nth-child(6),
+  #jadualSyarikat td.tindakan { width: 160px; min-width: 140px; }
+  .actions { flex-direction: column; align-items: flex-start; gap: 4px; }
+}
+
+.tindakan select {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 13px;
+  background: #fff;
+}
